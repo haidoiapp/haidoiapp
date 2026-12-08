@@ -1,16 +1,13 @@
-## Hi there 👋
+# HAIDOI
 
-<!--
-**haidoiapp/haidoiapp** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Two people. One sport. Today.**
 
-Here are some ideas to get you started:
+HAIDOI finds you one person nearby who wants to play the same sport, today. Pick the day, pick the sport, JOIN, and call each other.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 32 sports, from football and tennis to chess and oină
+- Matched both ways: sport, day, level, age, distance
+- Fair play: a small coin deposit keeps everyone showing up
+
+Free on iPhone and Android, coming soon.
+
+🌐 [haidoi.com](https://haidoi.com) · ✉️ support@haidoi.com
